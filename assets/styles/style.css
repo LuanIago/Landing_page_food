@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+:root {
+    --main-color: #E9A209;
+    --btn-color: #FFCB45;
+    --btn-light-color: #F8D477;
+    --tx-light-gray-color: #434343;
+    --tx-regular-gray-color: #1d1d1dad;
+    --tx-dark-gray-color: #1d1d1d;
+    --tx-yellow-color: #e9a209;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    text-decoration: none;
+    list-style: none;
+    font-family: "Poppins", sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    color: var(--tx-dark-gray-color);
+}
+
+body {
+    background-color: #FFF9EA;
+}
+
+/* STYLE DEFAULT */
+.container {
+    padding: 1.7rem 8%;
+}
+
+.btn-default {
+    padding: 12px;
+    border-radius: 12px;
+    background-color: var(--btn-color);
+    border: none;
+    cursor: pointer;
+    color: #000;
+    font-weight: 600;
+    box-shadow: 2px 2px 10px #ccc;
+    transition: all 0.2s ease-in;
+}
+
+.navbar-right:hover .btn-default {
+    background-color: var(--btn-light-color);
+    transform: translate(-2px, -2px);
+    box-shadow: 4px 4px 15px #ccc;
+}
+
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+#header_logo i {
+    display: inline;
+    font-size: 26px;
+    color: var(--main-color);
+}
+
+#navbar {
+    display: flex;
+    align-items: center;
+}
+
+#mobile_menu {
+    display: flex;
+    align-items: center;
+    gap: 19.6rem;
+}
+
+#nav_list {
+    display: flex;
+    gap: 3rem;
+}
+
+#nav_list a {
+    color: var(--tx-regular-gray-color);
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+#nav_list a:hover {
+    color: var(--tx-dark-gray-color);
+}
+
+#nav_list .nav_item.active a {
+    color: var(--tx-dark-gray-color);
+    border-bottom: 3px solid var(--btn-color);
+}
+
+#mobile_button {
+    display: none;
+}
+
+#mobile_button i {
+    font-size: 26px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 1170px) {
+    header {
+        position: relative;
+    }
+
+    #mobile_menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    #nav_list {
+        flex-direction: column;
+        gap: 14px;
+        align-items: center;
+    }
+
+    #mobile_button {
+        display: block;
+    }
+}
+
