@@ -32,7 +32,7 @@ body {
 }
 
 .btn-default {
-    padding: 12px;
+    padding: 10px 12px;
     border-radius: 12px;
     background-color: var(--btn-color);
     border: none;
@@ -43,6 +43,7 @@ body {
     transition: all 0.2s ease-in;
 }
 
+.btn-default:hover,
 .navbar-right:hover .btn-default {
     background-color: var(--btn-light-color);
     transform: translate(-2px, -2px);
@@ -56,6 +57,12 @@ header {
     justify-content: space-between;
     align-items: center;
     width: 100%;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    z-index: 99;
+    background-color: #FFF9EA;
 }
 
 #header_logo i {
@@ -104,30 +111,116 @@ header {
     cursor: pointer;
 }
 
-@media screen and (max-width: 1170px) {
-    header {
-        position: relative;
-    }
 
-    #mobile_menu {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        right: 0;
-        flex-direction: column;
-        align-items: center;
-        gap: 12px;
-    }
-
-    #nav_list {
-        flex-direction: column;
-        gap: 14px;
-        align-items: center;
-    }
-
-    #mobile_button {
-        display: block;
-    }
+/* MAIN CONTENT */
+#content {
+    margin-top: 84.38px;
 }
 
+
+/* SECTION HOME */
+#home {
+    display: flex;
+    min-height: calc(100vh - 84.38px);
+    position: relative;
+}
+
+.shape {
+    position: absolute;
+    background-color: #FFE8B4;
+    width: 50%;
+    height: 100%;
+    border-radius: 40% 30% 0% 20%;
+    right: 0px;
+    z-index: -1;
+}
+
+#cta {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    flex: 1;
+    padding-right: 11.6rem;
+    ;
+}
+
+#cta .title {
+    margin-bottom: 2rem;
+}
+
+#cta .title,
+#cta .title span {
+    font-weight: 700;
+    font-size: 4rem;
+}
+
+#cta .title span {
+    color: var(--tx-yellow-color);
+}
+
+#cta .description {
+    font-size: 19px;
+}
+
+
+#cta_buttons {
+    display: flex;
+    gap: 1.5rem;
+    margin: 1.6rem 0rem;
+}
+
+#cta_buttons a {
+    color: var(--tx-dark-gray-color);
+    font-weight: 600;
+    box-shadow: 2px 2px 4px #ccc;
+    transition: all 0.2s ease-in;
+}
+
+#cta_buttons a:hover {
+    box-shadow: 2px 2px 10px #ccc;
+}
+
+#phone_button {
+    background-color: #fff;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+}
+
+#phone_button button {
+    color: var(--tx-dark-gray-color);
+    font-weight: 500;
+    box-shadow: none;
+}
+
+
+.social-media-buttons {
+    display: flex;
+    gap: 1.3rem;
+}
+
+.social-media-buttons a i {
+    border-radius: 8px;
+    font-size: 20px;
+    box-shadow: 2px 2px 4px #ccc;
+    width: 100%;
+    height: 100%;
+    padding: 8px 12px;
+    background-color: #fff;
+    transition: all 0.2s ease-in;
+}
+
+.social-media-buttons a i:hover {
+    box-shadow: 2px 2px 10px #ccc;
+}
+
+#banner {
+    flex: 1;
+}
+
+#banner img {
+    height: 100%;
+    width: fit-content;
+}

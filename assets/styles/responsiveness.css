@@ -1,0 +1,57 @@
+@media screen and (max-width: 1170px) {
+    header {
+        position: relative;
+    }
+
+    #mobile_menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+    }
+
+    #nav_list {
+        flex-direction: column;
+        gap: 14px;
+        align-items: center;
+    }
+
+    #mobile_button {
+        display: block;
+    }
+
+
+    #home {
+        min-height: 100%;
+        padding-top: 0px;
+    }
+
+    #banner,
+    .shape {
+        display: none;
+    }
+
+    #cta {
+        align-items: center;
+        padding-right: 0rem;
+    }
+
+    #cta .title,
+    #cta .description {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 450px) {
+    #cta_buttons {
+        flex-direction: column;
+    }
+
+    #cta_buttons a {
+        text-align: center;
+    }
+}
