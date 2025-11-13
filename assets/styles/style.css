@@ -124,6 +124,13 @@ header {
     margin-top: 1.6rem;
 }
 
+.section-subtitle {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #000;
+    margin-bottom: 2rem;
+}
+
 
 /* SECTION HOME */
 #home {
@@ -240,16 +247,9 @@ header {
     text-align: center;
 }
 
-.section-subtitle {
-    font-size: 35px;
-    font-weight: 700;
-    color: #000;
-    margin-bottom: 2rem;
-}
-
 #dishes {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(226px, 1fr));
     gap: 25px;
 }
 
@@ -312,4 +312,66 @@ header {
 
 .dish-price .btn-default {
     padding: 8px 14px;
+}
+
+
+/* SECTION REVIEWS */
+#reviews {
+    display: flex;
+    gap: 2.3rem;
+}
+
+#reviews_chef {
+    width: 45%;
+    height: auto;
+}
+
+#reviews_content {
+    padding: 0px 8px;
+}
+
+#reviews_content .section-subtitle {
+    font-size: 3rem;
+}
+
+.feedback {
+    display: flex;
+    background-color: #fff;
+    max-width: 550px;
+    border-radius: 10px;
+    padding: 12px 15px;
+    gap: 1.1rem;
+    margin: 0px auto 20px auto;
+    transition: all 0.2s ease-out;
+    box-shadow: 0px 0px 16px #ccc;
+}
+
+.feedback:hover {
+    box-shadow: 0px 0px 18px #bbb;
+}
+
+.feedback-avatar {
+    height: 100px;
+    width: 100px;
+}
+
+.feedback-user {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    color: var(--tx-regular-gray-color);
+}
+
+.feedback-user i {
+    color: var(--main-color);
+}
+
+.feedback-text {
+    width: 100%;
+    text-align: justify;
+    margin-top: 7px;
+}
+
+#reviews_content .btn-default {
+    margin-top: 18px;
 }

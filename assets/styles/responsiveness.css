@@ -68,10 +68,30 @@
     #cta .description {
         text-shadow: 2px 2px 2px #ccc;
     }
+
+    #dishes {
+        grid-template-columns: repeat(auto-fit, minmax(311px, 1fr));
+    }
+
+    #reviews {
+        display: block;
+    }
+
+    #reviews_chef {
+        display: none;
+    }
+
+    #reviews_content {
+        text-align: center;
+    }
 }
 
 
 @media screen and (max-width: 600px) {
+    * {
+        font-size: 14px;
+    }
+
     #banner {
         max-height: 80%;
     }
@@ -79,6 +99,9 @@
 
 
 @media screen and (max-width: 450px) {
+    * {
+        font-size: 12px;
+    }
 
     #cta .title,
     #cta .title span {
@@ -95,5 +118,24 @@
 
     #banner {
         max-height: 60%;
+    }
+
+    #dishes {
+        grid-template-columns: 1fr;
+    }
+
+    .dish img {
+        height: 150px;
+        width: auto;
+    }
+
+    #menu .section-subtitle,
+    #reviews_content .section-subtitle {
+        font-size: 1.8rem;
+    }
+
+    .feedback {
+        flex-direction: column;
+        align-items: center;
     }
 }
