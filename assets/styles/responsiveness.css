@@ -1,9 +1,6 @@
 @media screen and (max-width: 1170px) {
-    header {
-        position: relative;
-    }
-
     #mobile_menu {
+        background-color: rgb(255, 249, 234, 0.9);
         display: none;
         position: absolute;
         top: 100%;
@@ -35,6 +32,25 @@
         display: none;
     }
 
+    .shape {
+        display: block;
+        margin: auto;
+        width: 100%;
+        border-radius: 100% 0% 0% 0%;
+        position: absolute;
+    }
+
+    #banner {
+        display: block;
+        position: absolute;
+        opacity: 0.4;
+        z-index: -1;
+        right: 0px;
+        bottom: 0px;
+        max-height: 90%;
+        height: 100%;
+    }
+
     #cta {
         align-items: center;
         padding-right: 0rem;
@@ -44,14 +60,40 @@
     #cta .description {
         text-align: center;
     }
+
+    #cta .title span {
+        text-shadow: 2px 2px 2px #333;
+    }
+
+    #cta .description {
+        text-shadow: 2px 2px 2px #ccc;
+    }
 }
 
+
+@media screen and (max-width: 600px) {
+    #banner {
+        max-height: 80%;
+    }
+}
+
+
 @media screen and (max-width: 450px) {
+
+    #cta .title,
+    #cta .title span {
+        font-size: 3rem;
+    }
+
     #cta_buttons {
         flex-direction: column;
     }
 
     #cta_buttons a {
         text-align: center;
+    }
+
+    #banner {
+        max-height: 60%;
     }
 }
