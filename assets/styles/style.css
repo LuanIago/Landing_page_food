@@ -375,3 +375,20 @@ header {
 #reviews_content .btn-default {
     margin-top: 18px;
 }
+
+
+/* FOOTER */
+footer {
+    background-color: #FFE8B4;
+}
+
+#footer_items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#copyright {
+    color: var(--tx-dark-gray-color);
+    font-weight: 500;
+}

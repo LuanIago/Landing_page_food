@@ -95,6 +95,11 @@
     #banner {
         max-height: 80%;
     }
+
+    #footer_items {
+        flex-direction: column;
+        gap: 25px;
+    }
 }
 
 
