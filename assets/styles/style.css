@@ -57,7 +57,7 @@ header {
     justify-content: space-between;
     align-items: center;
     width: 100%;
-    position: fixed;
+    position: sticky;
     top: 0px;
     left: 0px;
     right: 0px;
@@ -113,10 +113,6 @@ header {
 
 
 /* MAIN CONTENT */
-#content {
-    margin-top: 84.38px;
-}
-
 .section-title {
     font-size: 25px;
     color: var(--tx-yellow-color);
@@ -205,6 +201,10 @@ header {
     padding: 5px 12px;
 }
 
+#phone_button:hover {
+    background-color: #eee;
+}
+
 #phone_button button {
     color: var(--tx-dark-gray-color);
     font-weight: 500;
@@ -230,6 +230,7 @@ header {
 
 .social-media-buttons a i:hover {
     box-shadow: 2px 2px 10px #ccc;
+    background-color: #eee;
 }
 
 #banner {
