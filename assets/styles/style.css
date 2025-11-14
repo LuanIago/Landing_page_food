@@ -131,7 +131,7 @@ header {
 /* SECTION HOME */
 #home {
     display: flex;
-    height: calc(100vh - 84.38px);
+    height: calc(100dvh - 84.38px);
     position: relative;
     overflow: hidden;
 }
